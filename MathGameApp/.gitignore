@@ -51,3 +51,7 @@ fastlane/test_output
 
 # Bundle analyzer
 bundle-analyzer.html
+
+# Personal and compressed files
+*.7z
+*.docx
